@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paper Trails · A public service simulation | JSI</title>
+<meta name="description" content="Run a fictional public service office in Canberra. Try an AI pilot, change a workflow or bring staff together. See who waits and what the office learns.">
+<meta property="og:title" content="Paper Trails · JSI">
+<meta property="og:description" content="A pixel-art simulation of public service, AI and the choices that shape an institution.">
+<meta property="og:image" content="https://sch-jsi.github.io/jsi/projects/paper-trails/cover.png">
+<meta property="og:url" content="https://sch-jsi.github.io/jsi/projects/paper-trails/"><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="shelf-nav" role="navigation" aria-label="JSI Shelf"><a href="../../" aria-label="Return to the JSI Shelf">S&amp;C Holdings / JSI</a><span>/</span><strong>Paper Trails</strong></div>
+<main>
+<header>
+<div class="brand"><canvas width="136" height="18" id="logo" aria-label="Paper Trails"></canvas></div>
+<div id="date"></div>
+<div class="transport"><button id="pause" title="Play or pause (Space)" aria-label="Play or pause"></button><button id="speed" title="Change speed">1×</button><button id="step" title="Advance one workday (N)" aria-label="Advance one workday">▶│</button></div>
+<div class="right"><button data-go="audio" aria-label="Sound" title="Sound" id="speaker"></button><button data-go="menu" title="Game menu" aria-label="Game menu">☰</button></div>
+</header>
+<div id="stage">
+<section id="scene" aria-label="Visit the Office of Community Programmes">
+<canvas width="480" height="310" id="town" aria-label="Animated Canberra office. Use room signs or People to visit team members."></canvas>
+<div id="signs"></div>
+<div class="plaque">OFFICE OF COMMUNITY PROGRAMMES</div>
+</section>
+<aside id="pad"></aside>
+</div>
+<nav aria-label="Game tools"></nav>
+</main>
+<dialog id="panel" aria-labelledby="heading"><div id="bar"><button id="back" aria-label="Back">‹</button><h2 id="heading"></h2><button id="close" aria-label="Close">×</button></div><div id="page"></div></dialog>
+<div id="toast" role="status"></div>
+<input hidden type="file" id="upload" accept="application/json,.json">
+<script src="world.js"></script><script>window.World={scenarios,staff,rooms,actions}</script>
+<script src="model.js"></script><script src="art.js"></script><script src="sources.js"></script><script src="game.js"></script>
+</body></html>
